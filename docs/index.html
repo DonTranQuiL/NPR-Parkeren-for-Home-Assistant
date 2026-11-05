@@ -53,7 +53,7 @@
                 whether your coordinates are inside a zone, and recent traffic decisions.
             </p>
             <div class="flex flex-wrap justify-center gap-4">
-                <a href="#installation" class="px-6 py-3 rounded-full bg-sky-600 hover:bg-sky-500 text-white font-semibold transition-all">Install with HACS</a>
+                <a href="#installation" class="px-6 py-3 rounded-full bg-sky-600 hover:bg-sky-500 text-white font-semibold transition-all">Install</a>
                 <a href="https://github.com/DonTranQuiL/NPR-Parkeren-for-Home-Assistant/releases" target="_blank" class="px-6 py-3 rounded-full bg-white/5 hover:bg-white/10 border border-white/10 text-white font-semibold transition-all">Latest release</a>
             </div>
         </div>
@@ -120,12 +120,19 @@
     <section id="installation" class="py-20 border-t border-white/5">
         <div class="max-w-3xl mx-auto px-6">
             <h2 class="text-3xl font-bold text-white mb-8 text-center">Install</h2>
+            <h3 class="text-white font-semibold mb-2">Marketplace <span class="text-slate-400 font-normal">· Home Assistant 2026.11+, recommended</span></h3>
+            <ol class="space-y-4 text-slate-300 mb-6">
+                <li class="flex gap-4"><span class="flex h-8 w-8 items-center justify-center rounded-full bg-sky-600 text-white text-sm font-bold shrink-0">1</span><span>Settings → <strong class="text-white">Marketplace</strong> → search for <strong class="text-white">NPR Parkeren</strong></span></li>
+                <li class="flex gap-4"><span class="flex h-8 w-8 items-center justify-center rounded-full bg-sky-600 text-white text-sm font-bold shrink-0">2</span><span>Open it and click <strong class="text-white">Install</strong>. Setup starts right away, no restart needed</span></li>
+                <li class="flex gap-4"><span class="flex h-8 w-8 items-center justify-center rounded-full bg-sky-600 text-white text-sm font-bold shrink-0">3</span><span>Enter municipality, latitude, longitude and radius. The area manager is resolved during setup.</span></li>
+            </ol>
+            <a href="https://my.home-assistant.io/redirect/marketplace_repository/?owner=DonTranQuiL&amp;repository=NPR-Parkeren-for-Home-Assistant&amp;category=integration" class="inline-flex px-6 py-3 rounded-full bg-sky-600 hover:bg-sky-500 text-white font-semibold transition-all">Open in Marketplace</a>
+            <h3 class="text-white font-semibold mt-10 mb-2">HACS <span class="text-slate-400 font-normal">· Home Assistant before 2026.11</span></h3>
+            <p class="text-slate-400 text-sm mb-4">NPR Parkeren is in the HACS default list, so no custom repository is needed. <a class="text-sky-300 hover:underline" href="https://my.home-assistant.io/redirect/hacs_repository/?owner=DonTranQuiL&amp;repository=NPR-Parkeren-for-Home-Assistant&amp;category=integration">Open in HACS</a></p>
             <ol class="space-y-4 text-slate-300">
-                <li class="flex gap-4"><span class="flex h-8 w-8 items-center justify-center rounded-full bg-sky-600 text-white text-sm font-bold shrink-0">1</span><span>HACS → Integrations → ⋮ → <strong class="text-white">Custom repositories</strong></span></li>
-                <li class="flex gap-4"><span class="flex h-8 w-8 items-center justify-center rounded-full bg-sky-600 text-white text-sm font-bold shrink-0">2</span><span>URL: <code class="text-sky-300">https://github.com/DonTranQuiL/NPR-Parkeren-for-Home-Assistant</code> · Category: Integration</span></li>
-                <li class="flex gap-4"><span class="flex h-8 w-8 items-center justify-center rounded-full bg-sky-600 text-white text-sm font-bold shrink-0">3</span><span>Download <strong class="text-white">NPR Parkeren</strong>, then restart Home Assistant</span></li>
-                <li class="flex gap-4"><span class="flex h-8 w-8 items-center justify-center rounded-full bg-sky-600 text-white text-sm font-bold shrink-0">4</span><span>Settings → Devices &amp; services → Add Integration → NPR Parkeren</span></li>
-                <li class="flex gap-4"><span class="flex h-8 w-8 items-center justify-center rounded-full bg-sky-600 text-white text-sm font-bold shrink-0">5</span><span>Enter municipality, latitude, longitude and radius. The area manager is resolved during setup.</span></li>
+                <li class="flex gap-4"><span class="flex h-8 w-8 items-center justify-center rounded-full bg-sky-600 text-white text-sm font-bold shrink-0">1</span><span>HACS → search for <strong class="text-white">NPR Parkeren</strong> → Download, then restart Home Assistant</span></li>
+                <li class="flex gap-4"><span class="flex h-8 w-8 items-center justify-center rounded-full bg-sky-600 text-white text-sm font-bold shrink-0">2</span><span>Settings → Devices &amp; services → Add Integration → NPR Parkeren</span></li>
+                <li class="flex gap-4"><span class="flex h-8 w-8 items-center justify-center rounded-full bg-sky-600 text-white text-sm font-bold shrink-0">3</span><span>Enter municipality, latitude, longitude and radius. The area manager is resolved during setup.</span></li>
             </ol>
             <div class="mt-10 rounded-2xl border border-white/10 bg-slate-900/80 p-6">
                 <h3 class="text-white font-semibold mb-3">Lovelace card</h3>
