@@ -25,9 +25,19 @@
 
 NPR Parkeren reads the Nationaal Parkeer Register on RDW open data for a single municipality and the official gazette (Gemeenteblad). It shows paid parking, permit zones, blue zones, garages and lots; the tariff and maximum stay that apply at the current weekday and time; whether your coordinates are inside a zone; and recent traffic decisions. Full polygons stay in the coordinator cache. Entities publish a centroid and at most twelve ring points.
 
-## Install (HACS)
+## Install
 
-**NPR Parkeren** is submitted to the **HACS default list**, so you can install it straight from the HACS store:
+### Marketplace (Home Assistant 2026.11 and newer, recommended)
+
+[![Open your Home Assistant instance and open this repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=DonTranQuiL&repository=NPR-Parkeren-for-Home-Assistant&category=integration)
+
+1. In Home Assistant, go to **Settings > Marketplace** and search for **NPR Parkeren** (or use the button above).
+2. Open it and select **Install**. The setup starts right away, no restart needed.
+3. Enter the municipality name, the latitude and longitude to test, and a radius.
+
+### HACS (Home Assistant before 2026.11)
+
+**NPR Parkeren** is in the **HACS default list**, so you can install it straight from the HACS store:
 
 1. Open **HACS** in your sidebar and search for **NPR Parkeren**.
 2. Open it and click **Download**.
