@@ -13,6 +13,7 @@
 [![HACS Validation](https://img.shields.io/github/actions/workflow/status/DonTranQuiL/NPR-Parkeren-for-Home-Assistant/hacs.yaml?style=for-the-badge&label=HACS%20VALIDATION&color=5dbb0f)](https://github.com/DonTranQuiL/NPR-Parkeren-for-Home-Assistant/actions)
 [![Tests](https://img.shields.io/github/actions/workflow/status/DonTranQuiL/NPR-Parkeren-for-Home-Assistant/pytest.yml?style=for-the-badge&label=TESTS&color=5dbb0f)](https://github.com/DonTranQuiL/NPR-Parkeren-for-Home-Assistant/actions)
 [![Code Checks](https://img.shields.io/github/actions/workflow/status/DonTranQuiL/NPR-Parkeren-for-Home-Assistant/codechecker.yml?style=for-the-badge&label=CODE%20CHECKS&color=5dbb0f)](https://github.com/DonTranQuiL/NPR-Parkeren-for-Home-Assistant/actions)
+[![CodeQL](https://img.shields.io/github/actions/workflow/status/DonTranQuiL/NPR-Parkeren-for-Home-Assistant/codeql.yml?style=for-the-badge&label=CodeQL)](https://github.com/DonTranQuiL/NPR-Parkeren-for-Home-Assistant/actions/workflows/codeql.yml)
 [![Ruff](https://img.shields.io/badge/code%20style-ruff-000000?style=for-the-badge)](https://github.com/astral-sh/ruff)
 [![Maintainer](https://img.shields.io/badge/maintainer-%40DonTranQuiL-007ec6?style=for-the-badge)](https://github.com/DonTranQuiL)
 [![Discord](https://img.shields.io/badge/Discord-join%20community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/qaHPTTKHae)
@@ -101,6 +102,12 @@ NPR tables are filtered to the area manager of the entry and cached for 12 hours
 A new decision that mentions a watched street fires `npr_parkeren_decision` on the event bus. Publication dates come from the feed. The integration does not invent start or end dates.
 
 Service `npr_parkeren.refresh` refreshes every configured municipality.
+
+## Security & Privacy
+
+- **Automated security scanning:** Continuously scanned on every commit, pull request, and weekly schedule with [GitHub CodeQL](https://github.com/DonTranQuiL/NPR-Parkeren-for-Home-Assistant/actions/workflows/codeql.yml) and **Dependabot** vulnerability alerts.
+- **No telemetry or tracking:** This integration does not collect analytics or phone home — it only communicates with its configured data source and your local Home Assistant instance.
+- **Responsible disclosure:** Private vulnerability reporting is enabled. See [SECURITY.md](https://github.com/DonTranQuiL/NPR-Parkeren-for-Home-Assistant/security/policy) to report a security issue privately.
 
 ## Disclaimer
 
